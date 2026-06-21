@@ -1,0 +1,68 @@
+img{
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+h1{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: -5px;
+    color: rgb(255, 255, 255);
+}
+.two{
+    display: flex;
+    justify-content: space-around;
+}
+h2{
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgba(128, 128, 128, 0.558);
+    margin-top: -15px;
+}
+.products{
+    width: 400px;
+    height: 100%;
+    background-color: rgb(215, 215, 147);
+    border-radius: 10px;
+}
+.addBtn{
+    width: 30px;
+    height: 30px;
+    border: 1px solid black;
+    border-radius: 50%;
+    background: white;
+    font-size: 20px;
+    text-align: center;
+    margin-top: -15px;
+    cursor: pointer;
+}
+#cart{
+    width: 500px;
+    height: 500px;
+    overflow-y: scroll;
+    background-color: grey;
+    border-radius: 20px;
+}
+.btn2{
+    font-size: 13px;
+    border: none;
+    width: 100px;
+    height: 30px;
+    background-color: rgb(210, 123, 123);
+    border-radius: 10px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.main{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100vh;
+}
+.insidecart{
+    margin-left: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    margin-top: 20px;
+}
